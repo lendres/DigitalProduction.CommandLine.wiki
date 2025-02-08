@@ -9,7 +9,6 @@ Applied to the class.
 This attribute defines the class as the command line manager.
 
 ## Parameters
-The `CommandLineManagerAttribute` can contain the following attributes:
 - `ApplicationName` A descriptive property that defaults to the corresponding attribute defined on the executing assembly.
 - `Copyright` A descriptive property that defaults to the corresponding attribute defined on the executing assembly.
 - `Version` A descriptive property that defaults to the corresponding attribute defined on the executing assembly.
