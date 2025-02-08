@@ -48,6 +48,6 @@ Defines parameters that are command line options.  These parameters will be set 
 - `MaxValue` Specifies the largest value allowed.  Only valid for numerical types.  If `null`, the largest value for the type is used.  The default is `null`. 
 - `Aliases` Alternate names for the option.  This is a string property, and multiple names are separated by a space or a comma.  Must be unique from all other names and aliases.
 - `Prohibits`  A comma delimited string of option names that cannot be used with the option.  If option `a` is prohibited by option `b`, then option `b` is also implicitly prohibited by option `a`, so there is no requirement to specify it explicitly.
-- `BoolFunction` Specifies how boolean options are interpreted.  It accepts an enumeration [BoolFunction](https://github.com/lendres/DigitalProduction.CommandLine/wiki/Enumerations#BoolFunction) value.
+- `BoolFunction` Specifies how boolean options are interpreted.  It accepts an enumeration [`BoolFunction`](https://github.com/lendres/DigitalProduction.CommandLine/wiki/Enumerations#BoolFunction) value.
 - `DefaultAssignmentValue` Provides the default value if the option is specified on the command line but no value is supplied.  If the option is not specified on the command line, this property has no effect.  The value specified must be of the same type as the option (e.g. you cannot pass "example" to a value expecting an `int`).
 - `RequireExplicitAssignment` The option-level version of [`CommandLineManagerAttribute RequireExplicitAssignment`](#parameters)
