@@ -30,10 +30,8 @@ An option group is a logical grouping of options. This serves mainly two purpose
 - `Name` a user friendly name for the group.
 - `Description` a description of the group.
 - `Require` specifies how many of the options in the group can be used.  The value is from the enumeration [`OptionGroupRequirement`](https://github.com/lendres/DigitalProduction.CommandLine/wiki/Enumerations#OptionGroupRequirement)
-- `RequireExplicitAssignment` The group level version of [`CommandLineManagerAttribute RequireExplicitAssignment`](#parameters)
-- `` 
-- `` 
-- `` 
+- `RequireExplicitAssignment` The group-level version of [`CommandLineManagerAttribute RequireExplicitAssignment`](#parameters)
+
 
 
 
@@ -42,6 +40,13 @@ An option group is a logical grouping of options. This serves mainly two purpose
 Applied to the parameters.
 
 ## Description
-Defines parameters that are command line options.  These parameters will be set by the command line manager if the associated command line arguments provided to the application.
+Defines parameters that are command line options.  These parameters will be set by the command line manager if the associated command line arguments are provided to the application.
 
 ## Parameters
+
+- 
+- 
+- 
+- 
+- 
+- `RequireExplicitAssignment` The option-level version of [`CommandLineManagerAttribute RequireExplicitAssignment`](#parameters)
