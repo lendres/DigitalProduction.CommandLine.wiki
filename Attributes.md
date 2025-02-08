@@ -43,10 +43,14 @@ Applied to the parameters.
 Defines parameters that are command line options.  These parameters will be set by the command line manager if the associated command line arguments are provided to the application.
 
 ## Parameters
-
-- 
-- 
-- 
-- 
-- 
+- `Name` This denotes the name of the option as it should be specified on the command line.  If this property is not explicitly specified, the name of the option will be the same as the name of the member to which the attribute is applied.
+- `` 
+- `` 
+- `` 
+- `` 
+- `` 
+- `` 
+- `` 
+- `` 
+- `` 
 - `RequireExplicitAssignment` The option-level version of [`CommandLineManagerAttribute RequireExplicitAssignment`](#parameters)
