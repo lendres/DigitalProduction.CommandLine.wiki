@@ -4,3 +4,11 @@
 - `AtLeastOne` This indicates that *at least* one of the options contained within this group must be specified, i.e. one or more options from this group must be specified.
 - `ExactlyOne` This indicates that *exactly* one option from this group must be specified, no more and no less.
 - `All` Indicates that *all* options from this group must be specified on the command line.
+
+# `BoolFunction`
+- `` 
+- `` 
+- `` 
+- `` 
+- `` 
+- `` 
