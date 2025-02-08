@@ -14,9 +14,9 @@ The `CommandLineManagerAttribute` can contain the following attributes:
 - `Copyright` descriptive property that defaults to the corresponding attribute defined on the executing assembly.
 - `Version` descriptive property that defaults to the corresponding attribute defined on the executing assembly.
 - `Description` descriptive property that defaults to the corresponding attribute defined on the executing assembly.
-- `EnabledOptionStyles`allows you to specify the option styles that should be recognized by the parser.  It can be set to any combination of the flags from the enum `OptionStyles`.  For more information, see the [Option Styles]().
+- `EnabledOptionStyles`allows you to specify the option styles that should be recognized by the parser.  It can be set to any combination of the flags from the enum [`OptionStyles`]().
 - `IsCaseSensitive` specifies whether the option names are case-sensitive or not.  The default is that options are not case-sensitive.
-- `RequireExplicitAssignment` indicates whether the available assignment characters must be used for assigning a value to an option.  If this is set to false (the default), values can also be assigned to options by delimiting them from the option name with a space, e.g. `ex1.exe /name Peter`.  If set to true the example above would generate an error saying "missing value for option 'name"', since the assignment character was not specified.  Hence setting this to true requires all values to be assigned using an available assignment character, e.g. `ex1.exe /name:Peter`.  Note that this parameter is also available for option groups and options themselves, and setting it to a specific value in this attribute merely acts as the default for any options specified, and can be overridden on an individual option-by-option basis or for entire option groups if so desired.
+- `RequireExplicitAssignment` indicates whether the available assignment characters must be used for assigning a value to an option.  If this is set to false (the default), values can also be assigned to options by delimiting them from the option name with a space, e.g. `ex1.exe /name Peter`.  If set to true the example above would generate an error saying "missing value for option 'name"', since the assignment character was not specified.  Hence setting this to true requires all values to be assigned using an available assignment character, e.g. `ex1.exe /name:Peter`.  Note that this parameter is also available for option groups and options themselves.  The priority order is option, group, class.  That is setting it at the option level overrides everything else and setting it at the group level overrides the class level.
 
 # CommandLineOptionGroupAttribute
 ## Usage
@@ -30,7 +30,7 @@ An option group is a logical grouping of options. This serves mainly two purpose
 - `Name` a user friendly name for the group.
 - `Description` a description of the group.
 - `Require` specifies how many of the options in the group can be used.  The value is from the enumeration [`OptionGroupRequirement`](https://github.com/lendres/DigitalProduction.CommandLine/wiki/Enumerations#OptionGroupRequirement)
-- `` 
+- `RequireExplicitAssignment` The group level version of [`CommandLineManagerAttribute RequireExplicitAssignment`](#parameters)
 - `` 
 - `` 
 - `` 
