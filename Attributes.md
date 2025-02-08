@@ -10,13 +10,13 @@ This attribute defines the class as the command line manager.
 
 ## Parameters
 The `CommandLineManagerAttribute` can contain the following attributes:
-- `ApplicationName` descriptive property that defaults to the corresponding attribute defined on the executing assembly.
-- `Copyright` descriptive property that defaults to the corresponding attribute defined on the executing assembly.
-- `Version` descriptive property that defaults to the corresponding attribute defined on the executing assembly.
-- `Description` descriptive property that defaults to the corresponding attribute defined on the executing assembly.
+- `ApplicationName` A descriptive property that defaults to the corresponding attribute defined on the executing assembly.
+- `Copyright` A descriptive property that defaults to the corresponding attribute defined on the executing assembly.
+- `Version` A descriptive property that defaults to the corresponding attribute defined on the executing assembly.
+- `Description` A descriptive property that defaults to the corresponding attribute defined on the executing assembly.
 - `EnabledOptionStyles`allows you to specify the option styles that should be recognized by the parser.  It can be set to any combination of the flags from the enum [`OptionStyles`]().
-- `IsCaseSensitive` specifies whether the option names are case-sensitive or not.  The default is that options are not case-sensitive.
-- `RequireExplicitAssignment` indicates whether the available assignment characters must be used for assigning a value to an option.  If this is set to false (the default), values can also be assigned to options by delimiting them from the option name with a space, e.g. `ex1.exe /name Peter`.  If set to true the example above would generate an error saying "missing value for option 'name"', since the assignment character was not specified.  Hence setting this to true requires all values to be assigned using an available assignment character, e.g. `ex1.exe /name:Peter`.  Note that this parameter is also available for option groups and options themselves.  The priority order is option, group, class.  That is setting it at the option level overrides everything else and setting it at the group level overrides the class level.
+- `IsCaseSensitive` Specifies whether the option names are case-sensitive or not.  The default is that options are not case-sensitive.
+- `RequireExplicitAssignment` Indicates whether the available assignment characters must be used for assigning a value to an option.  If this is set to false (the default), values can also be assigned to options by delimiting them from the option name with a space, e.g. `ex1.exe /name Peter`.  If set to true the example above would generate an error saying "missing value for option 'name"', since the assignment character was not specified.  Hence setting this to true requires all values to be assigned using an available assignment character, e.g. `ex1.exe /name:Peter`.  Note that this parameter is also available for option groups and options themselves.  The priority order is option, group, class.  That is setting it at the option level overrides everything else and setting it at the group level overrides the class level.
 
 # CommandLineOptionGroupAttribute
 ## Usage
@@ -26,14 +26,11 @@ Applied to the class.
 An option group is a logical grouping of options. This serves mainly two purposes. One purpose is to group the options into groups containing functionally similar options, since when the usage text is retrieved from the command line parser the options are also grouped according to the grouping specified.
 
 ## Parameters
-- `Id` identifier that must be unique among the option groups.  It is used to group parameters.  The `CommandLineOptionAttribute` uses this value to specify which group it belongs to.
-- `Name` a user friendly name for the group.
-- `Description` a description of the group.
-- `Require` specifies how many of the options in the group can be used.  The value is from the enumeration [`OptionGroupRequirement`](https://github.com/lendres/DigitalProduction.CommandLine/wiki/Enumerations#OptionGroupRequirement)
+- `Id` An identifier that must be unique among the option groups.  It is used to group parameters.  The `CommandLineOptionAttribute` uses this value to specify which group it belongs to.
+- `Name` A user-friendly name for the group.
+- `Description` A description of the group.
+- `Require` Specifies how many of the options in the group can be used.  The value is from the enumeration [`OptionGroupRequirement`](https://github.com/lendres/DigitalProduction.CommandLine/wiki/Enumerations#OptionGroupRequirement)
 - `RequireExplicitAssignment` The group-level version of [`CommandLineManagerAttribute RequireExplicitAssignment`](#parameters)
-
-
-
 
 # CommandLineOptionAttribute
 ## Usage
@@ -52,6 +49,6 @@ Defines parameters that are command line options.  These parameters will be set 
 - `MaxValue` Specifies the largest value allowed.  Only valid for numerical types.  If `null`, the largest value for the type is used.  The default is `null`. 
 - `Aliases` Alternate names for the option.  This is a string property, and multiple names are separated by a space or a comma.  Must be unique from all other names and aliases.
 - `Prohibits`  A comma delimited string of option names that cannot be used with the option.  If option `a` is prohibited by option `b`, then option `b` is also implicitly prohibited by option `a`, so there is no requirement to specify it explicitly.
-- `BoolFunction` Specifies how boolean options are interpreted.  It accepts a enumeration [BoolFunction](https://github.com/lendres/DigitalProduction.CommandLine/wiki/Enumerations#BoolFunction) value.
+- `BoolFunction` Specifies how boolean options are interpreted.  It accepts an enumeration [BoolFunction](https://github.com/lendres/DigitalProduction.CommandLine/wiki/Enumerations#BoolFunction) value.
 - `DefaultAssignmentValue` Provides the default value if the option is specified on the command line but no value is supplied.  If the option is not specified on the command line, this property has no effect.  The value specified must be of the same type as the option (e.g. you cannot pass "example" to a value expecting an `int`).
 - `RequireExplicitAssignment` The option-level version of [`CommandLineManagerAttribute RequireExplicitAssignment`](#parameters)
