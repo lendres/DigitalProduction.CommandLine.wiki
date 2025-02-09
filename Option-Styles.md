@@ -1,7 +1,7 @@
 # Introduction
 There are several styles for introducing options and specifying values belonging to those options on the command line.  The command line library provides support for many combinations of these styles through the use of the `EnabledOptionStyles` parameter of the `CommandLineManagerAttribute` and the `OptionStyles` flags enumeration.
 
-# Style
+# `OptionStyles`
 - `None` This denotes no styles enabled.  The parser will automatically set itself to this style upon encountering the end of options switch (--).
 - `Windows` This denotes the "Windows style" of options, meaning that options are introduced on the command line using the forward slash (/) character.  Option names are one or more characters in length and can not be grouped (see below).  Values to these options can (by default) be assigned using either the colon (:) character, the equals (=) character or by delimiting the option name from the value with a space (unless explicitly prohibited).  This flag is specified by default.
 - `LongUnix` This denotes the "GNU longopt style" of options, meaning that options are introduced on the command line using a double dash (--).  Option names are one or more characters in length and are never grouped (see below).  Values to these options can (by default) be assigned using either the equals (=) character or by delimiting the option name from the value with a space (unless explicitly prohibited).
