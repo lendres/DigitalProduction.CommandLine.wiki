@@ -21,5 +21,5 @@ The `CommandLineOptionAttribute` can be applied to members only of the built-in 
 - `ulong` and `ulong?`
 - `short` and `short?`
 - `ushort` and `ushort?`
-- `string'
-- `enum'
+- `string`
+- `enum`
